@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+venv/
+.venv/
+env/
+venv_pothole/
+
+# ML
+*.pt
+*.onnx
+*.engine
+*.tflite
+*.mlmodel
+runs/
+mlruns/
+wandb/
+
+# Node
+node_modules/
+.next/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Docker
+docker-compose.override.yml
+
+# Data
+*.sqlite
+*.db
+snapshots/
+datasets/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

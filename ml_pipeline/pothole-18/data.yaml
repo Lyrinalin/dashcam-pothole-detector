@@ -1,0 +1,13 @@
+names:
+- pothole
+nc: 1
+roboflow:
+  license: CC BY 4.0
+  project: pothole-vhmow
+  url: https://universe.roboflow.com/yeeun-kim-fyvoj/pothole-vhmow/dataset/18
+  version: 18
+  workspace: yeeun-kim-fyvoj
+path: c:/Users/Саша/Desktop/Ai/dashcam-pothole-detector/ml_pipeline/pothole-18
+test: train/images
+train: train/images
+val: train/images

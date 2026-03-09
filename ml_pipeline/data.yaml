@@ -1,0 +1,13 @@
+path: c:/Users/Саша/Desktop/Ai/dashcam-pothole-detector/dataset
+train: train/images
+val: val/images
+test: test/images
+
+nc: 6
+names:
+  0: pothole
+  1: crack_longitudinal
+  2: crack_transverse
+  3: crack_alligator
+  4: patch_deteriorated
+  5: marking_faded
